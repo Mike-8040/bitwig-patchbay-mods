@@ -3,7 +3,7 @@
   "mod": {
     "id": "pin-track",
     "name": "Arranger: Pin Track",
-    "version": "0.2.0-dev.3",
+    "version": "0.3.0",
     "author": "Mike8040",
     "description": "Keeps selected native Arranger track rows fixed at the top or Main at the bottom.",
     "documentation": "readme"
@@ -13,19 +13,13 @@
     "platform": "windows",
     "architecture": "x64"
   },
-  "resources": {
-    "pins": {
-      "kind": "directory",
-      "path": "pins",
-      "persistence": "created"
-    },
-    "readme": {
-      "kind": "file",
-      "path": "README.md",
-      "media_type": "text/markdown"
-    }
-  },
   "targets": {
+    "native-track-visibility": {
+      "kind": "method",
+      "owner": "bCf",
+      "name": "fBD",
+      "descriptor": "()V"
+    },
     "dwF.jTs": {
       "kind": "method",
       "owner": "dwF",
@@ -240,6 +234,18 @@
       "name": "Bqk",
       "descriptor": "LdVg;"
     },
+    "bCf.Anf": {
+      "kind": "field",
+      "owner": "bCf",
+      "name": "Anf",
+      "descriptor": "LdXL;"
+    },
+    "bCf.unz": {
+      "kind": "field",
+      "owner": "bCf",
+      "name": "unz",
+      "descriptor": "LdXL;"
+    },
     "bCg.beI-2": {
       "kind": "field",
       "owner": "bCg",
@@ -263,6 +269,18 @@
       "owner": "dwF",
       "name": "Gef",
       "descriptor": "(Lcom/bitwig/graphics/ijY;)V"
+    }
+  },
+  "resources": {
+    "pins": {
+      "kind": "directory",
+      "path": "pins",
+      "persistence": "created"
+    },
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
     }
   },
   "hooks": [
@@ -800,6 +818,10 @@
     "aGa.Bqk",
     "aZL",
     "aZM",
+    "bCf.Anf",
+    "bCf.beI-2",
+    "bCf.beI-3",
+    "bCf.unz",
     "bCg",
     "bCg.beI-2",
     "bCh",
