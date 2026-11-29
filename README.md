@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Disclaimer:** This tool is an independent, unofficial community project - it has **nothing to do with Bitwig or Bitwig GmbH** and is **not** affiliated with, endorsed by, or created in cooperation with Bitwig GmbH in any way.
 
-A collection of 19 workflow and UI mods for **Bitwig Studio** running on [Patchbay (BML)](https://github.com/shaboogen-dev/Patchbay). Built and tested against **Bitwig Studio 6.1.7** (compatible up to **Bitwig Studio 6.1.10**) (Windows x64) with Patchbay `0.36.0-dev.17`. Mods are not tested with macOs or Linux Bitwig builds, so I can't guaranteed if they are stable on those OS. 
+A collection of 19 workflow and UI mods for **Bitwig Studio** running on [Patchbay (BML)](https://github.com/shaboogen-dev/Patchbay). Built and tested against **Bitwig Studio 6.1.7** (compatible up to **Bitwig Studio 6.1.10**) (Windows x64) with Patchbay `0.36.0-dev.17`. Mods are not tested with macOs or Linux Bitwig builds, so I can't guaranteed if they are stable on those OS. Check out also the icon shortcut maker if you like quick access to your Bitwig like me. [Patchbay Shortcut Maker](https://github.com/Mike-8040/bitwig-patchbay-shortcut-launcher)
 
 ## Install
 
@@ -130,3 +130,13 @@ Hover over any device in the device chain to view its latency in milliseconds in
 | Interface: Dark Theme Notification Details | Useful for custom dark themes. Uses the active theme's *Light Text* color for notification detail text | — | [`dark-theme-notification-details-0.1.0-dev.1.zip`](https://github.com/Mike-8040/bitwig-patchbay-mods/releases/download/v0.1.0/dark-theme-notification-details-0.1.0-dev.1.zip) |
 | Interface: Dark Theme Text Selection | Useful for custom dark themes. Keeps selected text readable with dark text on the bright selection background | — | [`dark-theme-text-selection-0.1.0-dev.1.zip`](https://github.com/Mike-8040/bitwig-patchbay-mods/releases/download/v0.1.0/dark-theme-text-selection-0.1.0-dev.1.zip) |
 | Transport: Plug-in Space for Transport | Fix for plugins like UADx which steal the space bar focus. Only compatible with windows OS | — | [`plugin-space-for-transport-0.1.0-dev.1.zip`](https://github.com/Mike-8040/bitwig-patchbay-mods/releases/download/v0.1.0/plugin-space-for-transport-0.1.0-dev.1.zip) |
+
+---
+
+## Support
+
+While I originally made these mods prior to Patchbay release on top of Superpowers Patch to improve my own workflow, some required quite a bit of testing, tweaking, and burning through Codex tokens. If you appreciate the work, feel free to buy me a coffee. It's certainly not expected, but always appreciated. ☕
+
+<a href="https://ko-fi.com/V8L62BH5OU">
+  <img height="30" src="https://storage.ko-fi.com/cdn/kofi2.png" alt="Buy me a Ko-fi" />
+</a>
